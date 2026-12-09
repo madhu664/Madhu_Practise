@@ -1,0 +1,8 @@
+id,username,password,expected
+valid,tomsmith,SuperSecretPassword!,You logged into a secure area!
+wrong password,tomsmith,wrong,Your password is invalid!
+wrong username,wrong,SuperSecretPassword!,Your username is invalid!
+wrong username,nobody,wrong,Your username is invalid!
+wrong username,,SuperSecretPassword!,Your username is invalid!
+wrong password,tomsmith,,Your password is invalid!
+wrong username,,,Your password is invalid!
